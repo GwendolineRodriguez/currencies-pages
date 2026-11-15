@@ -11,7 +11,7 @@ redirect_from:
 
 # Privacy Policy for Currencies
 
-Effective Date: November 10, 2026
+Effective Date: November 15, 2026
 
 This Privacy Policy informs you regarding our policies concerning the collection, use, and disclosure of personal data when you use our application, Currencies (the "App"), and the choices you have associated with that data.
 
@@ -41,13 +41,17 @@ We do not use analytics tools (such as Google Analytics or Firebase) to track yo
 
 The App may process technical information locally on your device (e.g., your selected currencies or preferences) solely to operate the App. This information is not transmitted to us or any third party.
 
-##### C. Camera
+##### C. Clipboard
+
+The App reads your clipboard only when you choose Paste on an amount, to find the price in the pasted text, and writes to your clipboard only when you choose Copy on an amount or on the support email address. The pasted text is processed on your device and is not stored, transmitted to us or shared with any third party.
+
+##### D. Camera
 
 The price scan feature uses your device's camera to read price tags and convert them into your currencies. The App asks for your permission before accessing the camera, and you can change this at any time in your device's Settings.
 
 The camera feed is processed entirely on your device using Apple's built-in text recognition. The App does not take or save photos, and no images, video or scanned text are stored, transmitted to us or shared with any third party.
 
-The App keeps a count of the free scans you have used, stored only on your device, to know when the free scans are used up.
+The App keeps a count of the free scans you have used and the day of your last free scan, stored only on your device, to know how many free scans are left that day.
 
 ### 3. Storage and Security of Data
 
@@ -70,8 +74,9 @@ Google may still receive basic device data required for delivering non-personali
 
 The App offers optional StoreKit purchases:
 Currencies Pro: Pro Yearly (an auto-renewable subscription), Travel Pass (7 days, non-renewing) and Pro Lifetime (one-time purchase), which unlock all Pro features and remove advertising
-Remove Ads: a non-consumable purchase that disables all advertising within the App
+Remove Ads: a non-consumable purchase that disables all advertising within the App (no longer offered; previous buyers keep it)
 Tips: voluntary in-app purchases that support the developer
+Any of these purchases removes advertising for good
 The App checks your purchase and subscription status on your device through Apple's StoreKit. This information is not sent to us.
 All purchases are handled by Apple through the App Store.
 We do not receive any payment details or personal purchaser information.
