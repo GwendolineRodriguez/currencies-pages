@@ -11,7 +11,7 @@ redirect_from:
 
 # Terms and Conditions ("Terms") for Currencies
 
-Effective Date: November 15, 2026
+Effective Date: December 2, 2026
 
 Some features described here require the latest version of the app.
 
@@ -31,7 +31,7 @@ The core currency conversion features of the App are free to use. Optional paid 
 
 ##### A. What Pro Includes
 
-Currencies Pro ("Pro") unlocks all paid features of the App, including price scanning with your camera, removes advertising, and includes new Pro features as they are released. Some Pro features may offer a limited number of free uses before a Pro purchase is required. For price scanning, the free uses are given again each day.
+Currencies Pro ("Pro") unlocks all paid features of the App, including price scanning with your camera, and includes new Pro features as they are released. Some Pro features may offer a limited number of free uses before a Pro purchase is required. For price scanning, the free uses are given again each day.
 
 Pro is available through the following options:
 
@@ -39,21 +39,15 @@ Pro is available through the following options:
 - **Travel Pass (7 days)**: a non-renewing purchase that gives access to Pro for 7 days. It does not renew automatically. If you buy a Travel Pass while another one is active, the new pass starts when the active one ends.
 - **Pro Lifetime**: a one-time purchase that gives access to Pro for as long as the App is available.
 
-The App also offers voluntary tips that support the developer. Tips do not unlock Pro features.
-
-Remove Ads, a one-time purchase that removes advertising, is no longer offered. If you bought it, you keep it.
+The App does not show advertising. Remove Ads, a one-time purchase that removed advertising, is no longer offered or needed.
 
 The price of each option is shown in the App before you buy and in the App Store, in your local currency. Prices may vary by country or region and may change over time.
 
-##### B. Removal of Advertising
-
-Any purchase in the App removes advertising for good, including a tip, a Travel Pass that has ended and a Pro Yearly subscription that has ended or been cancelled. Pro features themselves stay available only while your Pro access is active. Advertising is not removed for a purchase that has been refunded.
-
-##### C. Payment
+##### B. Payment
 
 All purchases are made through Apple's App Store. Payment is charged to your Apple Account at confirmation of purchase. We do not receive or store your payment details.
 
-##### D. Automatic Renewal of Pro Yearly
+##### C. Automatic Renewal of Pro Yearly
 
 - Pro Yearly automatically renews for another year unless auto-renew is turned off at least 24 hours before the end of the current subscription period.
 - Your Apple Account will be charged for renewal within 24 hours before the end of the current period, at the price of the subscription at that time. If the price increases, Apple will notify you in advance and, where required, ask for your consent before renewing.
@@ -61,15 +55,15 @@ All purchases are made through Apple's App Store. Payment is charged to your App
 - If you cancel, you keep access to Pro until the end of the current paid period. Cancelling does not refund the current period.
 - If a free trial is offered, any unused portion of it is forfeited when you purchase a subscription.
 
-##### E. Refunds
+##### D. Refunds
 
 Refunds are handled by Apple under the App Store's terms and policies. To request a refund, visit [reportaproblem.apple.com](https://reportaproblem.apple.com). We cannot issue refunds directly.
 
-##### F. Restoring Purchases and Family Sharing
+##### E. Restoring Purchases and Family Sharing
 
-You can restore Pro Yearly, Pro Lifetime and Remove Ads on another device signed in to the same Apple Account by tapping "Restore Purchases" in the App. The removal of advertising that comes with any purchase is restored too. Pro Yearly, Pro Lifetime and Remove Ads may be shared with your family through Apple Family Sharing, where available. Travel Passes and tips cannot be shared.
+You can restore Pro Yearly and Pro Lifetime on another device signed in to the same Apple Account by tapping "Restore Purchases" in the App. Pro Yearly and Pro Lifetime may be shared with your family through Apple Family Sharing, where available. Travel Passes cannot be shared.
 
-##### G. Changes to Pro
+##### F. Changes to Pro
 
 We may add, change or remove Pro features over time. If we stop offering Pro Yearly, active subscriptions will not renew and you will keep access until the end of your current paid period.
 
