@@ -11,7 +11,7 @@ redirect_from:
 
 # Terms and Conditions ("Terms") for Currencies
 
-Effective Date: December 2, 2026
+Effective Date: December 5, 2026
 
 Some features described here require the latest version of the app.
 
@@ -31,7 +31,7 @@ The core currency conversion features of the App are free to use. Optional paid 
 
 ##### A. What Pro Includes
 
-Currencies Pro ("Pro") unlocks all paid features of the App, including price scanning with your camera, and includes new Pro features as they are released. Some Pro features may offer a limited number of free uses before a Pro purchase is required. For price scanning, the free uses are given again each day.
+Currencies Pro ("Pro") unlocks all paid features of the App and includes new Pro features as they are released.
 
 Pro is available through the following options:
 
@@ -53,6 +53,7 @@ All purchases are made through Apple's App Store. Payment is charged to your App
 - Your Apple Account will be charged for renewal within 24 hours before the end of the current period, at the price of the subscription at that time. If the price increases, Apple will notify you in advance and, where required, ask for your consent before renewing.
 - You can manage your subscription and turn off auto-renewal at any time in your Apple Account settings (on iPhone: Settings > [your name] > Subscriptions) after purchase.
 - If you cancel, you keep access to Pro until the end of the current paid period. Cancelling does not refund the current period.
+- If Pro Yearly includes a free trial, it renews automatically as a paid subscription when the trial ends unless auto-renew is turned off at least 24 hours before the end of the trial.
 - If a free trial is offered, any unused portion of it is forfeited when you purchase a subscription.
 
 ##### D. Refunds

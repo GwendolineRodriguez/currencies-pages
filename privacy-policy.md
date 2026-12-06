@@ -11,7 +11,7 @@ redirect_from:
 
 # Privacy Policy for Currencies
 
-Effective Date: December 2, 2026
+Effective Date: December 5, 2026
 
 This Privacy Policy informs you regarding our policies concerning the collection, use, and disclosure of personal data when you use our application, Currencies (the "App"), and the choices you have associated with that data.
 
@@ -43,21 +43,23 @@ The App may process technical information locally on your device (e.g., your sel
 
 ##### C. Clipboard
 
-The App reads your clipboard only when you choose Paste on an amount, to find the price in the pasted text, and writes to your clipboard only when you choose Copy on an amount or on the support email address. The pasted text is processed on your device and is not stored, transmitted to us or shared with any third party.
+The App reads your clipboard only when you choose Paste on an amount, to find the price in the pasted text, and writes to your clipboard only when you choose Copy on an amount or on the support email address. Pasted text, and text you drag and drop onto the App, is processed on your device and is not stored, transmitted to us or shared with any third party.
 
 ##### D. Camera
 
 The price scan feature uses your device's camera to read price tags and convert them into your currencies. The App asks for your permission before accessing the camera, and you can change this at any time in your device's Settings.
 
-The camera feed is processed entirely on your device using Apple's built-in text recognition. The App does not take or save photos, and no images, video or scanned text are stored, transmitted to us or shared with any third party.
+The camera feed is processed entirely on your device using Apple's built-in text recognition and Apple's on-device language model to find the price in the recognized text. The App does not take or save photos, and no images, video or scanned text are stored, transmitted to us or shared with any third party.
 
-The App keeps a count of the free scans you have used and the day of your last free scan, stored only on your device, to know how many free scans are left that day.
+##### E. iCloud Sync
+
+With Currencies Pro, the App keeps your list of currencies, their fees or taxes, their amount formats and your last chosen tip in your own iCloud account, using Apple's iCloud key-value storage, so they are the same on all your devices signed in to it. This data is stored and synced by Apple under Apple's privacy policy; we cannot access it. Signing out of iCloud on a device stops the sync there. Exchange rates and your other preferences are not synced.
 
 ### 3. Storage and Security of Data
 
 We do not collect or store Personal Data.
 
-Any data processed within the App is stored only on your device and is protected by your device's operating system.
+Any data processed within the App is stored on your device and is protected by your device's operating system. With Currencies Pro, the settings described in "iCloud Sync" are also stored in your own iCloud account.
 
 ### 4. Advertising and In-App Purchases
 
